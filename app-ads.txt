@@ -1,6 +1,1 @@
-# Kinto Studio - app-ads.txt
-# Official app-ads.txt for KINTO: Artisan Block Puzzle (com.kinto.artisanblockpuzzle).
-# This file is a comment-only template until a Google AdMob publisher ID is ready.
-# When you have your AdMob publisher ID, paste the authorized seller line below
-# this comment block, using the format Google provides, for example:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-7872574257117531, DIRECT, f08c47fec0942fa0
